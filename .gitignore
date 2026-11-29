@@ -1,0 +1,11 @@
+# KiCad temporary and local files
+*.kicad_prl
+*.lck
+_autosave-*
+*.bak
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp

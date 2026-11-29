@@ -1,0 +1,201 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e3de73a5-1f1e-4f0d-9bc0-be563213fb34")
+	(paper "A4")
+	(title_block
+		(title "4-Channel Sensor Acquisition Board")
+	)
+	(lib_symbols)
+	(sheet
+		(at 158.75 19.685)
+		(size 102.87 64.77)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1bcfe088-ba7e-4ce1-8f37-8f46cc492672")
+		(property "Sheetname" "PT100_INPUT"
+			(at 158.75 18.9734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pt100_input.kicad_sch"
+			(at 158.75 85.0396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RM_4CH_Acquisition"
+				(path "/e3de73a5-1f1e-4f0d-9bc0-be563213fb34"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.655 95.885)
+		(size 102.235 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "34462178-390d-4550-bed2-c4a018d96cdc")
+		(property "Sheetname" "MCU_INTERFACE"
+			(at 160.655 95.1734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "muc_interface.kicad_sch"
+			(at 160.655 162.5096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RM_4CH_Acquisition"
+				(path "/e3de73a5-1f1e-4f0d-9bc0-be563213fb34"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.845 96.52)
+		(size 91.44 67.31)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "46d194a1-dca8-48ab-b58a-8ca1da1eda77")
+		(property "Sheetname" "CURRENT_INPUT"
+			(at 29.845 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_input.kicad_sch"
+			(at 29.845 164.4146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RM_4CH_Acquisition"
+				(path "/e3de73a5-1f1e-4f0d-9bc0-be563213fb34"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.305 18.415)
+		(size 92.71 57.785)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "66191da9-c003-4ced-a71d-1d4b96cda897")
+		(property "Sheetname" "POWER_SUPPLY"
+			(at 27.305 17.7034 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 27.305 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RM_4CH_Acquisition"
+				(path "/e3de73a5-1f1e-4f0d-9bc0-be563213fb34"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
