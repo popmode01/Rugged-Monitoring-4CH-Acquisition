@@ -1,68 +1,82 @@
 # Rugged Monitoring – 4-Channel Acquisition Board
 
+**Electronics R&D | KiCad Hardware Design**
+
+A 4-channel industrial sensor acquisition board designed for monitoring **2 × PT100 temperature sensors** and **2 × 4–20 mA current-loop transmitters**, powered by a nominal 24 V DC supply.
+
 ## Project Overview
-This repository contains the KiCad schematic design package for a Rugged Monitoring 4-Channel Acquisition Board.
 
-The supplied design package includes:
-- Main KiCad project and hierarchical schematic
-- Power-supply schematic
-- PT100 input schematic
-- Current-input schematic
-- MCU-interface schematic
-- Custom KiCad symbol library for the TPS26610
-- Bill of Materials (BOM) in CSV format
+The design includes:
 
-## Design Blocks
-Based on the supplied schematic sheets and BOM, the design includes:
 - STM32G071KBU6N microcontroller
-- PT100 RTD input circuitry using MAX31865 interface ICs
-- Two 4–20 mA current-loop input connectors
-- 24 V input power and DC/DC / LDO power circuitry
+- Two PT100 RTD input channels using MAX31865 interface ICs
+- Two 4–20 mA current-loop input channels
+- 24 V DC input power and DC/DC + LDO power circuitry
 - RS-485 communication interface using THVD1450
-- Protection and isolation-related components, including TPS26610 and AMC3330 devices
+- Input protection and isolated signal-conditioning components
 
-## Repository Contents
-| File | Description |
+## Repository Structure
+
+| Folder / File | Description |
 |---|---|
-| `RM_4CH_Acquisition.kicad_pro` | Main KiCad project |
-| `RM_4CH_Acquisition.kicad_sch` | Main hierarchical schematic |
-| `power_supply.kicad_sch` | Power-supply sheet |
-| `pt100_input.kicad_sch` | PT100 input sheet |
-| `current_input.kicad_sch` | Current-input sheet |
-| `muc_interface.kicad_sch` | MCU interface sheet |
+| `01_KiCad_Design/` | Complete KiCad project and schematic files |
+| `RM_4CH_Acquisition.kicad_pro` | Main KiCad project file |
+| `RM_4CH_Acquisition.kicad_sch` | Top-level hierarchical schematic |
+| `power_supply.kicad_sch` | Power supply schematic |
+| `pt100_input.kicad_sch` | PT100 input schematic |
+| `current_input.kicad_sch` | 4–20 mA input schematic |
+| `muc_interface.kicad_sch` | MCU interface schematic |
 | `RM_TPS26610.kicad_sym` | Custom symbol library |
-| `sym-lib-table` | Symbol library table |
-| `4CH_BOM.csv` | Bill of Materials |
-| `README_SUBMISSION.txt` | Original submission note |
+| `sym-lib-table` | KiCad symbol library table |
+| `03_BOM/4CH-BOM.csv` | Updated Bill of Materials |
+| `03_BOM/RM-4CH Component Ratings Guide.xlsx` | Component ratings reference guide |
 
-## Open the Project
-1. Install KiCad.
-2. Download or clone this repository.
-3. Keep the project files and `RM_TPS26610.kicad_sym` in the same directory.
-4. Open `RM_4CH_Acquisition.kicad_pro` in KiCad.
-5. Open the schematic editor to inspect the hierarchical sheets.
+## Bill of Materials (BOM)
 
-## Important Project Status
-**This repository currently contains the schematic package only.** The supplied ZIP did not include a PCB layout file (`.kicad_pcb`) or Gerber manufacturing outputs. Therefore, PCB routing and manufacturing readiness are not claimed.
+The updated BOM is available in CSV format:
 
-Before manufacturing:
-- Complete the PCB layout and assign/verify footprints.
-- Run ERC and resolve or document all relevant warnings.
-- Run PCB DRC after layout.
-- Verify component ratings, manufacturer part numbers, connector pinouts, and power requirements against datasheets.
-- Confirm the external 24 V loop-power arrangement for the 2-wire 4–20 mA loops, as noted in the original submission note.
-- Generate and review Gerber and drill files.
+`03_BOM/4CH-BOM.csv`
 
-## Bill of Materials
-The BOM is provided as `4CH_BOM.csv`. Review component ratings, exact manufacturer part numbers, and sourcing details before procurement.
+The component ratings guide is provided separately in Excel format and includes reference information for passive components.
 
-## License
-No license has been specified for this project yet. Add an appropriate license before inviting reuse or redistribution.
+The guide contains four worksheets covering:
+- Resistors
+- Capacitors
+- Inductors
+- Ferrite beads
 
-## How to View the Schematic
+## Open the KiCad Project
 
-**Note:** To view the circuit schematic, first download and save the project files to your local computer. Then open the `RM_4CH_Acquisition.kicad_pro` project file using KiCad software.
+1. Install KiCad on your computer.
+2. Clone or download this repository.
+3. Extract the repository if downloaded as a ZIP file.
+4. Open KiCad Project Manager.
+5. Select `01_KiCad_Design/RM_4CH_Acquisition.kicad_pro`.
+6. Open the schematic to inspect the circuit.
 
-You can explore the complete hierarchical schematic and individual circuit sheets within the KiCad Schematic Editor.
+**Important:** To inspect or edit the schematic, download the project files to your computer and open the `.kicad_pro` file using KiCad.
 
-**Required Software:** KiCad (latest stable version recommended).
+## Design Scope
+
+The repository contains the KiCad project, hierarchical schematic sheets, BOM and component ratings documentation.
+
+**PCB layout and manufacturing Gerber files are not included in this repository.**
+
+The 2-wire 4–20 mA transmitters use an external 24 V loop supply.
+
+## Tools Used
+
+- KiCad – Schematic design
+- Git – Version control
+- GitHub – Project repository
+- Microsoft Excel – Component ratings documentation
+
+## Author
+
+**Mohan Yadav**  
+B.Tech – Electronics & Communication Engineering  
+College of Technology, GBPUAT Pantnagar
+
+---
+
+*This repository documents the hardware design and component selection for a 4-channel industrial sensor acquisition system.*
