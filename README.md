@@ -58,3 +58,11 @@ The BOM is provided as `4CH_BOM.csv`. Review component ratings, exact manufactur
 
 ## License
 No license has been specified for this project yet. Add an appropriate license before inviting reuse or redistribution.
+
+## How to View the Schematic
+
+**Note:** To view the circuit schematic, first download and save the project files to your local computer. Then open the `RM_4CH_Acquisition.kicad_pro` project file using KiCad software.
+
+You can explore the complete hierarchical schematic and individual circuit sheets within the KiCad Schematic Editor.
+
+**Required Software:** KiCad (latest stable version recommended).
