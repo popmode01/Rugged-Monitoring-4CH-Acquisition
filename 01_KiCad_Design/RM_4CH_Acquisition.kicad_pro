@@ -385,7 +385,7 @@
           "group_by": false,
           "label": "Operating temperature",
           "name": "Operating temperature",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -457,6 +457,12 @@
           "group_by": false,
           "label": "Dielectric",
           "name": "Dielectric",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Operating Temp",
+          "name": "Operating Temp",
           "show": true
         }
       ],
