@@ -1,6 +1,6 @@
 # Rugged Monitoring – 4-Channel Industrial Data Acquisition Board
 
-**Electronics R&D | KiCad Hardware Design**
+**KiCad Schematic Design**
 
 A 4-channel industrial sensor acquisition board designed to monitor **2 × PT100 temperature sensors** and **2 × 4–20 mA current-loop transmitters**, powered by a nominal 24 V DC supply.
 
