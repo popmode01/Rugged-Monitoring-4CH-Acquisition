@@ -73,7 +73,7 @@ The 2-wire 4–20 mA transmitters use an external 24 V loop supply.
 
 ## Author
 
-**Mohan Yadav**  
+**Mohan**  
 B.Tech – Electronics & Communication Engineering  
 College of Technology, GBPUAT Pantnagar
 
