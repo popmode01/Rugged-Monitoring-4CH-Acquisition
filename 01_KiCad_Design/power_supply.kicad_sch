@@ -2460,6 +2460,26 @@
 		)
 		(uuid "4d7825d6-e132-4dfb-b2b0-f2bd6fff8b94")
 	)
+	(text "3.3V output main\n"
+		(exclude_from_sim no)
+		(at 223.266 125.984 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5a8db2dd-b064-41c2-a15f-d67b0fd0e981")
+	)
+	(text "Main output to load"
+		(exclude_from_sim no)
+		(at 159.004 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6a0de56c-4758-44f3-9a9b-6d756b3c3158")
+	)
 	(text "+24V_Connector\n"
 		(exclude_from_sim no)
 		(at 267.208 49.53 0)
@@ -4171,6 +4191,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 148.59 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "MSS1246T-683MLC"
 			(at 148.59 110.49 0)
 			(hide yes)
 			(show_name no)
